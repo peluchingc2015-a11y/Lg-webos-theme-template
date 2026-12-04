@@ -1,13 +1,13 @@
 {
-    "id": "org.webosbrew.hbchannel",
-    "version": "0.8.0",
-    "vendor": "webosbrew.org",
-    "title": "Homebrew Channel",
-    "icon": "assets/icon80.png",
-    "largeIcon": "assets/icon130.png",
+    "id": "com.sinosnsbrew.hbchannel",
+    "version": "0.1.0",
+    "vendor": "Simpsonbrew.com",
+    "title": "Simpsonfanbrew",
+    "icon": "assets/icon.png",
+    "largeIcon": "assets/icon2.png",
     "splashBackground": "assets/splash.png",
     "main": "index.html",
-    "iconColor": "#cf0652",
+    "iconColor": "#FFF200",
     "type": "web",
-    "appDescription": "webOS Homebrew installer"
+    "appDescription": "webOS Simpsonsbrew installer"
 }
