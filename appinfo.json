@@ -1,0 +1,13 @@
+{
+    "id": "org.webosbrew.hbchannel",
+    "version": "0.8.0",
+    "vendor": "webosbrew.org",
+    "title": "Homebrew Channel",
+    "icon": "assets/icon80.png",
+    "largeIcon": "assets/icon130.png",
+    "splashBackground": "assets/splash.png",
+    "main": "index.html",
+    "iconColor": "#cf0652",
+    "type": "web",
+    "appDescription": "webOS Homebrew installer"
+}
