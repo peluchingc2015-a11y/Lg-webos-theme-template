@@ -1,3 +1,3 @@
-## Webos Simpsonsbrew
+## Webos Simpsonsbrowser
 
 install simpsonsfans brew channel
